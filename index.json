@@ -75,15 +75,15 @@
         }
       ],
       "based_on": "",
-      "app_version": "2.0.7-beta.4",
-      "translated": 10854,
+      "app_version": "2.0.8-beta.1",
+      "translated": 11105,
       "outdated": 0,
       "total": 11105,
       "path": "languages/zh-Hans/zh-hans.json",
-      "commit": "0451938c3bcf03a33df0edba11e9a3e2c6091987",
-      "updated": "2026-12-05",
-      "size": 1514217,
-      "sha256": "5c5cd2a3597886fc08fde50f409ecc3f49c1fa9ca23d83c0b091da9d166e880f"
+      "commit": "31b689222d82ccd79229908cffe22b01d5b970ab",
+      "updated": "2026-12-08",
+      "size": 1544062,
+      "sha256": "5b1e2dc14305cca88c6aa8005838e634705650635694db7d9a0cfd4135d75a4b"
     },
     {
       "id": "hi",
