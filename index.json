@@ -50,14 +50,14 @@
       ],
       "based_on": "",
       "app_version": "2.0.8-beta.1",
-      "translated": 11151,
+      "translated": 11164,
       "outdated": 0,
       "total": 11164,
       "path": "languages/bn/bn.json",
-      "commit": "4496cfb7c72ce2651da2caabfa8dad1d1898d675",
-      "updated": "2026-12-08",
-      "size": 2120664,
-      "sha256": "789d74f60ea26dd8f0bff38a1e64a45c880feb8d39e8e6cf7305f5cab2e7e629"
+      "commit": "3c7ad4ae0bdbe5b1a46e0cdee6720206f494544b",
+      "updated": "2026-12-09",
+      "size": 2122700,
+      "sha256": "c1f2ecd9c94a7100cf185e56697348eb6a613a696b6d76be256c580be1917182"
     },
     {
       "id": "zh-hans",
