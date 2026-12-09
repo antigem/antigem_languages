@@ -11535,7 +11535,20 @@
     "settings.dialog.donateSubtitle": "AntiGem আর এর পেছনের মানুষদের সাহায্য করুন",
     "settings.dialog.terminalUseAppTheme": "অ্যাপের থিম ব্যবহার করুন",
     "settings.dialog.terminalUseAppThemeHint": "টার্মিনালে থিমের রং ও ওয়ালপেপার। বন্ধ থাকলে: Termux-এর নিজের কালো রূপ",
-    "settings.dialog.thisSavesOnlyTheLinuxSide": "এতে শুধু Linux পাশটুকু সংরক্ষণ হয়: ইনস্টল করা প্যাকেজ আর আপনার হোম ফোল্ডার (প্রজেক্ট, এজেন্টদের চ্যাট ও সেটিংস, Teams)। অ্যাপের নিজের ডেটা এতে সংরক্ষণ হয় না: নোট (নোটস থেকে এক্সপোর্ট করুন), প্রাইভেট স্পেস (এর নিজের ব্যাকআপ আছে), অ্যাপের সেটিংস আর ডিভাইসের চ্যাট।"
+    "settings.dialog.thisSavesOnlyTheLinuxSide": "এতে শুধু Linux পাশটুকু সংরক্ষণ হয়: ইনস্টল করা প্যাকেজ আর আপনার হোম ফোল্ডার (প্রজেক্ট, এজেন্টদের চ্যাট ও সেটিংস, Teams)। অ্যাপের নিজের ডেটা এতে সংরক্ষণ হয় না: নোট (নোটস থেকে এক্সপোর্ট করুন), প্রাইভেট স্পেস (এর নিজের ব্যাকআপ আছে), অ্যাপের সেটিংস আর ডিভাইসের চ্যাট।",
+    "settings.dialog.jumpButtonBackgroundOpacity": "ব্যাকগ্রাউন্ড অস্বচ্ছতা",
+    "settings.dialog.jumpButtonBottomGap": "ইনপুট বক্সের ওপরের উচ্চতা",
+    "settings.dialog.jumpButtonCenter": "মাঝখানে",
+    "settings.dialog.jumpButtonFadeAfter": "ম্লান হওয়ার সময়",
+    "settings.dialog.jumpButtonFromLeftEdge": "বাম প্রান্ত থেকে",
+    "settings.dialog.jumpButtonFromRightEdge": "ডান প্রান্ত থেকে",
+    "settings.dialog.jumpButtonIdle": "নিষ্ক্রিয়",
+    "settings.dialog.jumpButtonIdleOpacity": "নিষ্ক্রিয় অবস্থার অস্বচ্ছতা",
+    "settings.dialog.jumpButtonLeft": "বামে",
+    "settings.dialog.jumpButtonPosition": "অবস্থান",
+    "settings.dialog.jumpButtonRight": "ডানে",
+    "settings.dialog.jumpToBottomButton": "নিচে যাওয়ার বোতাম",
+    "settings.dialog.jumpToBottomButtonHint": "ইনপুট বক্সের ওপরে অবস্থান, অস্বচ্ছতা, নিষ্ক্রিয় অবস্থায় ম্লান হওয়া এবং উচ্চতা"
   },
   "sources": {
     "common.ok": "9dc",
@@ -22710,6 +22723,19 @@
     "settings.dialog.donateSubtitle": "fb9f0a9c",
     "settings.dialog.terminalUseAppTheme": "f0114391",
     "settings.dialog.terminalUseAppThemeHint": "8bc0cf45",
-    "settings.dialog.thisSavesOnlyTheLinuxSide": "dd150728"
+    "settings.dialog.thisSavesOnlyTheLinuxSide": "dd150728",
+    "settings.dialog.jumpButtonBackgroundOpacity": "14209739",
+    "settings.dialog.jumpButtonBottomGap": "c97d1c2e",
+    "settings.dialog.jumpButtonCenter": "7817b875",
+    "settings.dialog.jumpButtonFadeAfter": "a8efff58",
+    "settings.dialog.jumpButtonFromLeftEdge": "a1e8a560",
+    "settings.dialog.jumpButtonFromRightEdge": "1e97f757",
+    "settings.dialog.jumpButtonIdle": "22b3f4",
+    "settings.dialog.jumpButtonIdleOpacity": "999713df",
+    "settings.dialog.jumpButtonLeft": "241427",
+    "settings.dialog.jumpButtonPosition": "306cfd49",
+    "settings.dialog.jumpButtonRight": "4b4d1fc",
+    "settings.dialog.jumpToBottomButton": "250e6774",
+    "settings.dialog.jumpToBottomButtonHint": "c1b6446d"
   }
 }
