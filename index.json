@@ -23,15 +23,15 @@
         }
       ],
       "based_on": "",
-      "app_version": "2.0.7",
-      "translated": 10980,
+      "app_version": "2.0.9-beta.1",
+      "translated": 11164,
       "outdated": 0,
       "total": 11164,
       "path": "languages/ar/ar.json",
-      "commit": "b9f7d2404e6ebdea090ba26957a1cc5b4601a855",
-      "updated": "2026-12-06",
-      "size": 1814789,
-      "sha256": "5f97b3bcaef640d99716db31177f53a39a9a7a3eafbd249008596654b89a84cc"
+      "commit": "0c09bd3ebc7636d328f3f7d335696b9c6457142a",
+      "updated": "2026-12-09",
+      "size": 1843879,
+      "sha256": "35ae811efe573d2645c44c14670122c2ad94b66a016b87ce8e611d1c2b998dc8"
     },
     {
       "id": "bn",
