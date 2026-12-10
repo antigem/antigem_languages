@@ -28,10 +28,10 @@
       "outdated": 0,
       "total": 11164,
       "path": "languages/ar/ar.json",
-      "commit": "0c09bd3ebc7636d328f3f7d335696b9c6457142a",
-      "updated": "2026-12-09",
-      "size": 1843879,
-      "sha256": "35ae811efe573d2645c44c14670122c2ad94b66a016b87ce8e611d1c2b998dc8"
+      "commit": "84f8158fbde7c68121f57d572ea491931ed48978",
+      "updated": "2026-12-10",
+      "size": 1846502,
+      "sha256": "23c21e15a202f0548f3ada32d36b2486dbaebaaf6c6ed69bb5292e4d4e99e34a"
     },
     {
       "id": "bn",
