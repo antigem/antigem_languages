@@ -30,6 +30,7 @@ tap the language to show the app in it.
 | Indonesian | Bahasa Indonesia | 100% | [Neryou](https://github.com/Noirero) | [id](languages/id/id.json) |
 | Italian | Italiano | 95% | suka, Traduzione lingua italiana, [mirkoprx](https://github.com/mirkoprx) | [it](languages/it/it.json) |
 | Nepali | नेपाली | 81% | AntiGem AI | [ne](languages/ne/ne.json) |
+| Persian | فارسی | 98% | [Mehrshad0101](https://github.com/Mehrshad0101) | [fa](languages/fa/fa.json) |
 | Pirate English (TEST) · Test only, not for use | Pirate Speak | 42% | [AntiGem](https://github.com/Santoshkurmi) | [en-pirate-test](languages/en/en-pirate-test.json) |
 | Polish | Polski | 96% | AntiGem AI, BM, [ShadowUSM](https://github.com/ShadowUSM) | [pl](languages/pl/pl.json) |
 | Portuguese (Brazil) | Português (Brasil) | 100% | OPUS-MT / University of Helsinki, [Coding-BR](https://github.com/Coding-BR) | [pt-br](languages/pt-BR/pt-br.json) |

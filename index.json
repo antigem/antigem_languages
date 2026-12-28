@@ -250,6 +250,32 @@
       "sha256": "ce884f98b5e1d3613efd255d10fc5d8fa83474b0e2cabf4116fe98127c78be63"
     },
     {
+      "id": "fa",
+      "code": "fa",
+      "name": "Persian",
+      "native_name": "فارسی",
+      "variant": "",
+      "rtl": true,
+      "description": "ترجمهٔ کامل رابط AntiGem به فارسی با اصطلاحات یکدست و نگارش راست‌به‌چپ. با کمک هوش مصنوعی ترجمه و بازبینی شده است.",
+      "authors": [
+        {
+          "name": "Mehrshad0101",
+          "github": "Mehrshad0101",
+          "role": "Translation"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.9-beta.1",
+      "translated": 11152,
+      "outdated": 3,
+      "total": 11363,
+      "path": "languages/fa/fa.json",
+      "commit": "9d3e7d0790fe7c8f0164ec606afabb6a5cd98745",
+      "updated": "2026-12-28",
+      "size": 1849686,
+      "sha256": "183446956b03f9fd54e57c54070a71ba71555943bcde8e70d04b67b37e6ab12e"
+    },
+    {
       "id": "en-pirate-test",
       "code": "en",
       "name": "Pirate English (TEST)",
