@@ -271,14 +271,14 @@
       ],
       "based_on": "",
       "app_version": "2.0.9-beta.1",
-      "translated": 11152,
-      "outdated": 3,
+      "translated": 11363,
+      "outdated": 0,
       "total": 11363,
       "path": "languages/fa/fa.json",
-      "commit": "9d3e7d0790fe7c8f0164ec606afabb6a5cd98745",
-      "updated": "2026-12-28",
-      "size": 1849686,
-      "sha256": "183446956b03f9fd54e57c54070a71ba71555943bcde8e70d04b67b37e6ab12e"
+      "commit": "9074f6c8546c87c79c605ecdd68d40b07988add5",
+      "updated": "2026-12-29",
+      "size": 1881539,
+      "sha256": "9770fd37fcf75ee80373e64cf4f03b10ef460683c01a5e70932b8151ad5efb61"
     },
     {
       "id": "en-pirate-test",
