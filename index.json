@@ -481,6 +481,30 @@
       "sha256": "027f5e2d37f9a359b54628fc069c4752ead058f99b9d5f3640b44601b9815255"
     },
     {
+      "id": "uk",
+      "code": "uk",
+      "name": "Ukrainian",
+      "native_name": "Українська",
+      "variant": "",
+      "rtl": false,
+      "description": "Ukrainian translation of AntiGem, made with AI assistance and verified by a human",
+      "authors": [
+        {
+          "name": "Alter0Code"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.9",
+      "translated": 11363,
+      "outdated": 0,
+      "total": 11363,
+      "path": "languages/uk/uk.json",
+      "commit": "fb10de7b1e271dfd6e8f0bacf2744d34f8dcd0e0",
+      "updated": "2026-12-29",
+      "size": 1976028,
+      "sha256": "566f33d3aabdd918926bc2ca768047439dccd8876181342895061d8c878c5c2d"
+    },
+    {
       "id": "vi",
       "code": "vi",
       "name": "Vietnamese",

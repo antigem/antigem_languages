@@ -38,6 +38,7 @@ tap the language to show the app in it.
 | Spanish | Español | 100% | [Haggy Tlahuisca](https://github.com/HaggiTlahuisca) | [es](languages/es/es.json) |
 | Thai | ไทย | 100% | [pigotja](https://github.com/pigotja) | [th](languages/th/th.json) |
 | Turkish | Türkçe | 96% | [muazzezwq](https://github.com/muazzezwq) | [turkish](languages/tr/turkish.json) |
+| Ukrainian | Українська | 100% | Alter0Code | [uk](languages/uk/uk.json) |
 | Vietnamese | Tiếng Việt | 100% | AntiGem AI, [anhthao121](https://github.com/anhthao121), [huyzxr](https://github.com/huyzxr), [thtuan612](https://github.com/thtuan612) +1 | [vi](languages/vi/vi.json) |
 <!-- languages:end -->
 
