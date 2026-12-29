@@ -98,18 +98,23 @@
           "name": "Zmin",
           "github": "Zmin2003",
           "role": "Translation"
+        },
+        {
+          "name": "yuxi",
+          "github": "rdxyyds-lgtm",
+          "role": "Translation"
         }
       ],
       "based_on": "",
-      "app_version": "3.0.0-beta.8",
+      "app_version": "3.0.0-beta.9",
       "translated": 11347,
-      "outdated": 149,
+      "outdated": 152,
       "total": 11363,
       "path": "languages/zh-Hans/zh-hans.json",
-      "commit": "a657c97f86015ba308c464a2db0da60dc2587093",
-      "updated": "2026-12-28",
-      "size": 1837994,
-      "sha256": "986a4df889b7e2fcae89142667b60f7500054c49c10a50c4d20b6e0f5737745c"
+      "commit": "647c31738c09c3281a92b75b6f42747fb3cdaa2e",
+      "updated": "2026-12-29",
+      "size": 1840806,
+      "sha256": "136d572306bd8d7de0b8f997d23c2f591b90e994309e1004c60f12255cf1f985"
     },
     {
       "id": "de",

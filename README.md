@@ -24,7 +24,7 @@ tap the language to show the app in it.
 | Arabic | العربية | 100% | [AbdulAziz-Hatem](https://github.com/AbdulAziz-Hatem) | [ar](languages/ar/ar.json) |
 | Azerbaijani | Azərbaycan | 100% | [fn](https://github.com/ferhadnecef) | [az](languages/az/az.json) |
 | Bengali | বাংলা | 100% | [MD Tamim Hasan Akando](https://github.com/mthtamim) | [bn](languages/bn/bn.json) |
-| Chinese (Simplified) | 简体中文 | 99% | [Zmin](https://github.com/Zmin2003) | [zh-hans](languages/zh-Hans/zh-hans.json) |
+| Chinese (Simplified) | 简体中文 | 99% | [Zmin](https://github.com/Zmin2003), [yuxi](https://github.com/rdxyyds-lgtm) | [zh-hans](languages/zh-Hans/zh-hans.json) |
 | German | Deutsch | 100% | [Viktor Olenberg](https://github.com/Vitjao777), [GitHub Copilot](https://github.com/copilot) | [de](languages/de/de.json) |
 | Hindi | हिन्दी | 81% | AntiGem AI | [hi](languages/hi/hi.json) |
 | Indonesian | Bahasa Indonesia | 100% | [Neryou](https://github.com/Noirero) | [id](languages/id/id.json) |
